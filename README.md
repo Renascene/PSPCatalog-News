@@ -24,7 +24,7 @@ The application reads [`news.json`](news.json) from the `main` branch once at st
 |---|---|
 | `version` | Format version; currently `1`. |
 | `items` | Array of news items. |
-| `items[].id` | Unique, stable identifier. The app uses it to remember which items have been read. |
+| `items[].id` | Unique, stable identifier. Used to keep the currently open item on screen when the feed is refreshed. |
 | `items[].date` | Date in `YYYY-MM-DD` format. Older dates are shown first. |
 | `items[].title` | Title. Required. |
 | `items[].body` | News text. Separate paragraphs with `\n\n`. |
@@ -44,5 +44,7 @@ The application sorts items by date in ascending order (oldest first). Array ord
 The news window shows one item at a time. When it is opened, the oldest unread item is shown first. If all items are read, the latest item is shown.
 
 The counter follows the same chronological order: the oldest item is `1 of N` and the latest is `N of N`. `Previous` moves to an older item and `Next` moves to a newer item.
+
+Read state is stored locally in the Windows registry value `NewsReadIndices` as a JSON array of 1-based positions in the chronological list, for example `[1,2]`. Adding new items at the end of the list (with newer dates) does not change existing positions. Removing or reordering an existing item, or changing its date, shifts the positions and may therefore change which items are treated as read.
 
 The red dot on the bell disappears once all news items have been read. If the network is unavailable, the application shows the last saved copy of the feed.
