@@ -51,4 +51,6 @@ If a news item is removed from the feed, its id is removed from the read state a
 
 On the first launch of the application, the news window opens automatically once the language has been selected.
 
+The application also ships with a built-in copy of the first welcome news item (`id: 1`). If there is no saved feed and the network is unavailable, this copy is shown instead. It is replaced by the feed as soon as the application can load it.
+
 The red dot on the bell disappears once all news items have been read. If the network is unavailable, the application shows the last saved copy of the feed.
