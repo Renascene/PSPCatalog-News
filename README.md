@@ -25,14 +25,13 @@ The application reads [`news.json`](news.json) from the `main` branch once at st
 | `version` | Format version; currently `2`. |
 | `items` | Array of news items. |
 | `items[].id` | Unique positive integer identifier. The app uses it to remember read items and to keep the currently open item on screen when the feed is refreshed. |
-| `items[].legacyId` | Optional old string identifier. Used only to migrate read marks from app versions that stored string ids. |
 | `items[].date` | Date in `YYYY-MM-DD` format. Older dates are shown first. |
 | `items[].title` | Title. Required. |
 | `items[].body` | News text. Separate paragraphs with `\n\n`. |
 
 ## How to add a news item
 
-1. Add a new object to the `items` array with a **new numeric `id`** that is greater than every existing id (for example, `3` when the highest id is `2`).
+1. Add a new object to the `items` array with a **new numeric `id`** that is greater than every existing id (for example, `2` when the highest id is `1`).
 2. Set the date in `YYYY-MM-DD` format.
 3. Commit the change to the `main` branch.
 
@@ -49,7 +48,5 @@ The counter follows the same chronological order: the oldest item is `1 of N` an
 Read state is stored locally in the Windows registry value `NewsReadIds` as a JSON array of numeric news ids, for example `[1,2]`. Because ids are stable, adding, removing or reordering news items, or changing their dates, does not change which items are marked as read.
 
 If a news item is removed from the feed, its id is removed from the read state automatically the next time the feed is successfully refreshed.
-
-If an item already had a string id under an older app version, keep that value in `legacyId` so the existing read mark can be carried over automatically.
 
 The red dot on the bell disappears once all news items have been read. If the network is unavailable, the application shows the last saved copy of the feed.
