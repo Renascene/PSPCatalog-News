@@ -8,7 +8,7 @@ The application reads [`news.json`](news.json) from the `main` branch once at st
 
 ```json
 {
-  "version": 1,
+  "version": 2,
   "items": [
     {
       "id": 1,
@@ -22,7 +22,7 @@ The application reads [`news.json`](news.json) from the `main` branch once at st
 
 | Field | Purpose |
 |---|---|
-| `version` | Format version; currently `1`. |
+| `version` | Format version; currently `2`. |
 | `items` | Array of news items. |
 | `items[].id` | Unique positive integer identifier. The app uses it to remember read items and to keep the currently open item on screen when the feed is refreshed. |
 | `items[].legacyId` | Optional old string identifier. Used only to migrate read marks from app versions that stored string ids. |
