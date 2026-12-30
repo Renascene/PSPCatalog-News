@@ -2,16 +2,16 @@
   "version": 1,
   "items": [
     {
-      "id": "2026-12-30-welcome",
-      "date": "2026-12-30",
-      "title": "Welcome!",
-      "body": "Hello and welcome to RENASCENE Legacy: PSP.\n\nRENASCENE Legacy: PSP is an offline catalog of games and applications for the PlayStation Portable. It brings game information and related tools together in one place.\n\nPlease note that we do not accept game requests.\n\nWe hope you find the application useful. Happy New Year and best wishes for the year ahead!"
-    },
-    {
       "id": "2026-12-29-test-notification",
       "date": "2026-12-29",
       "title": "Test notification",
       "body": "This is a second test entry used to check navigation between news items. It can be removed from news.json at any time."
+    },
+    {
+      "id": "2026-12-30-welcome",
+      "date": "2026-12-30",
+      "title": "Welcome!",
+      "body": "Hello and welcome to RENASCENE Legacy: PSP.\n\nRENASCENE Legacy: PSP is an offline catalog of games and applications for the PlayStation Portable. It brings game information and related tools together in one place.\n\nPlease note that we do not accept game requests.\n\nWe hope you find the application useful. Happy New Year and best wishes for the year ahead!"
     }
   ]
 }
