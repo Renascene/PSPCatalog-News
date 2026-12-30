@@ -1,10 +1,10 @@
 # PSPCatalog-News
 
-Публичная лента новостей для раздела **«Центр уведомлений»** приложения **RENASCENE Legacy: PSP**.
+Public news feed for the **Notification Center** in **RENASCENE Legacy: PSP**.
 
-Приложение читает файл [`news.json`](news.json) из ветки `main` **один раз при запуске**. Токен и авторизация не нужны: репозиторий должен оставаться публичным.
+The application reads [`news.json`](news.json) from the `main` branch once at startup. No token or authentication is required; the repository must remain public.
 
-## Формат
+## Format
 
 ```json
 {
@@ -13,28 +13,28 @@
     {
       "id": "2026-12-30-first-news",
       "date": "2026-12-30",
-      "title": "Заголовок новости",
-      "body": "Текст новости.\n\nВторой абзац."
+      "title": "News title",
+      "body": "News text.\n\nSecond paragraph."
     }
   ]
 }
 ```
 
-| Поле | Назначение |
+| Field | Purpose |
 |---|---|
-| `version` | Версия формата, сейчас `1`. |
-| `items` | Массив новостей. |
-| `items[].id` | Уникальный стабильный идентификатор новости. По нему приложение помнит, что новость прочитана. |
-| `items[].date` | Дата в формате `ГГГГ-ММ-ДД`. Новые даты показываются первыми. |
-| `items[].title` | Заголовок. Обязательное поле. |
-| `items[].body` | Текст новости. Абзацы разделяются `\n\n`. |
+| `version` | Format version; currently `1`. |
+| `items` | Array of news items. |
+| `items[].id` | Unique, stable identifier. The app uses it to remember which items have been read. |
+| `items[].date` | Date in `YYYY-MM-DD` format. Newer dates are shown first. |
+| `items[].title` | Title. Required. |
+| `items[].body` | News text. Separate paragraphs with `\n\n`. |
 
-## Как добавить новость
+## How to add a news item
 
-1. Создайте новый элемент в начале массива `items` с **новым уникальным `id`**.
-2. Укажите дату в формате `ГГГГ-ММ-ДД`.
-3. Закоммитьте изменение в ветку `main`.
+1. Add a new object to the start of the `items` array with a **new, unique `id`**.
+2. Set the date in `YYYY-MM-DD` format.
+3. Commit the change to the `main` branch.
 
-> Если изменить текст существующей новости, оставив тот же `id`, приложение не будет считать её новой. Для нового уведомления всегда используйте новый `id`.
+> Changing the text of an existing item while keeping the same `id` will not make it count as new. Always use a new `id` for a new notification.
 
-Красная точка на колокольчике исчезает после того, как прочитаны все новости. Если сеть недоступна, приложение показывает последнюю сохранённую копию ленты.
+The red dot on the bell disappears once all news items have been read. If the network is unavailable, the application shows the last saved copy of the feed.
