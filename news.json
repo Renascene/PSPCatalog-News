@@ -3,9 +3,9 @@
   "items": [
     {
       "id": 1,
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Welcome!",
-      "body": "Hello and welcome to RENASCENE Legacy: PSP.\n\nRENASCENE Legacy: PSP is an offline catalog of games and applications for the PlayStation Portable. You can browse and search the catalog and find detailed information about each game in one place.\n\nBuilt-in tools help you work with your collection. You can scan and install games from ISO/CSO images and archives, PKG files, Redump images, and scene releases to PSP, PS Vita, or PPSSPP in Automatic mode, manage localization patches, and much more ;)\n\nWe hope you find the application useful. Happy New Year!\n\nP.S. We do not accept game requests."
+      "body": "RENASCENE Legacy: PSP is an offline catalog of games and applications for the PlayStation Portable. You can browse and search the catalog to find detailed information about each game, all in one place.\n\nBuilt-in tools make managing your collection even easier. You can scan and install games from ISO/CSO images, archives, PKG files, Redump images, and scene releases to PSP, PS Vita, or PPSSPP using Automatic mode. You can also manage localization patches and much more! ;)\n\nWe hope you find this application useful. Happy New Year!\n\nP.S.: We do not accept requests."
     }
   ]
 }

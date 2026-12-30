@@ -49,4 +49,6 @@ Read state is stored locally in the Windows registry value `NewsReadIds` as a JS
 
 If a news item is removed from the feed, its id is removed from the read state automatically the next time the feed is successfully refreshed.
 
+On the first launch of the application, the news window opens automatically once the language has been selected.
+
 The red dot on the bell disappears once all news items have been read. If the network is unavailable, the application shows the last saved copy of the feed.
