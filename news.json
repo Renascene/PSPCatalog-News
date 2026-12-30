@@ -2,18 +2,11 @@
   "version": 1,
   "items": [
     {
-      "id": 1,
-      "legacyId": "2026-12-29-test-notification",
-      "date": "2026-12-29",
-      "title": "Test notification",
-      "body": "This is a second test entry used to check navigation between news items. It can be removed from news.json at any time."
-    },
-    {
       "id": 2,
       "legacyId": "2026-12-30-welcome",
       "date": "2026-12-30",
       "title": "Welcome!",
-      "body": "Hello and welcome to RENASCENE Legacy: PSP.\n\nRENASCENE Legacy: PSP is an offline catalog of games and applications for the PlayStation Portable. It brings game information and related tools together in one place.\n\nPlease note that we do not accept game requests.\n\nWe hope you find the application useful. Happy New Year and best wishes for the year ahead!"
+      "body": "Hello and welcome to RENASCENE Legacy: PSP.\n\nRENASCENE Legacy: PSP is an offline catalog of games and applications for the PlayStation Portable. You can browse and search the catalog by title, Game ID, or BOX ID, and find detailed information about each game in one place.\n\nBuilt-in tools help you work with your collection: scan ISO/CSO images and archives, PKG files, Redump images, and scene releases, and manage localization patches.\n\nWe hope you find the application useful. Happy New Year!\n\nP.S. We do not accept game requests."
     }
   ]
 }

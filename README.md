@@ -48,6 +48,8 @@ The counter follows the same chronological order: the oldest item is `1 of N` an
 
 Read state is stored locally in the Windows registry value `NewsReadIds` as a JSON array of numeric news ids, for example `[1,2]`. Because ids are stable, adding, removing or reordering news items, or changing their dates, does not change which items are marked as read.
 
+If a news item is removed from the feed, its id is removed from the read state automatically the next time the feed is successfully refreshed.
+
 If an item already had a string id under an older app version, keep that value in `legacyId` so the existing read mark can be carried over automatically.
 
 The red dot on the bell disappears once all news items have been read. If the network is unavailable, the application shows the last saved copy of the feed.
